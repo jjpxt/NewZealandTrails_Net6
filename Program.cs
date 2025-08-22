@@ -1,14 +1,18 @@
 using Microsoft.EntityFrameworkCore;
 using NewZealandTrails_Net6.Data;
+using NewZealandTrails_Net6.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddAutoMapper(typeof(Program).Assembly);
 // Add services to the container.
 
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
+builder.Services.AddScoped<IRegionRepository, RegionRepository>();
 
 builder.Services.AddDbContext<NzWalksDbContext>(options =>
 {
