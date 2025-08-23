@@ -1,10 +1,8 @@
 ﻿using AutoMapper;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using NewZealandTrails_Net6.Models.Domain;
 using NewZealandTrails_Net6.Models.DTO;
 using NewZealandTrails_Net6.Repositories;
-using System.Drawing.Drawing2D;
 
 namespace NewZealandTrails_Net6.Controllers
 {
