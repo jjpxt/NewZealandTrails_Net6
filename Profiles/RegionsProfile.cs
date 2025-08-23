@@ -9,5 +9,6 @@ public class RegionsProfile : Profile
     public RegionsProfile()
     {
         CreateMap<Region, RegionDto>().ReverseMap();
+        CreateMap<AddRegionDto, Region>().ReverseMap();
     }
 }
